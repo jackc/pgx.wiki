@@ -3,3 +3,4 @@
 * [Error handling](https://github.com/jackc/pgx/wiki/Error-Handling)
 * [Numeric and decimal support](https://github.com/jackc/pgx/wiki/Numeric-and-decimal-support)
 * [Automatic prepared statement caching](https://github.com/jackc/pgx/wiki/Automatic-Prepared-Statement-Caching)
+* [UUID support](https://github.com/jackc/pgx/wiki/UUID-Support)
