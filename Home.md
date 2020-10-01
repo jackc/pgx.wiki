@@ -5,4 +5,4 @@
 * [Automatic prepared statement caching](https://github.com/jackc/pgx/wiki/Automatic-Prepared-Statement-Caching)
 * [UUID support](https://github.com/jackc/pgx/wiki/UUID-Support)
 
-Коля привет!
+Здарова MDST!
