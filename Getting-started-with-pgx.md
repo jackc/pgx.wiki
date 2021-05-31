@@ -44,6 +44,13 @@ $ go mod init hello
 go: creating new go.mod: module hello
 ```
 
+Add pgx to your Go modules:
+
+```
+$ go get github.com/jackc/pgx/v4
+go get: added github.com/jackc/pgx/v4 v4.11.0
+```
+
 ## Hello world from PostgreSQL
 
 Create the file `main.go` and copy and paste the following:
@@ -87,13 +94,6 @@ Use the same connection settings as were used when testing with `psql` above. If
 ```
 $ go run main.go
 Hello, world!
-```
-
-You may see some output from Go when it downloads pgx for the first time.
-
-```
-go: finding module for package github.com/jackc/pgx/v4
-go: found github.com/jackc/pgx/v4 in github.com/jackc/pgx/v4 v4.6.0
 ```
 
 ## Using a Connection Pool
