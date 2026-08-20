@@ -8,10 +8,10 @@ pgx requires a recent version of Go with module support. Use the `go version` co
 
 ```
 $ go version
-go version go1.19.1 darwin/amd64
+go version go1.27.0 linux/amd64
 ```
 
-The version should be at least 1.18.
+The version should be at least 1.25.
 
 pgx also requires a PostgreSQL database that is accessible from your host. Use `psql` to test your connection.
 
